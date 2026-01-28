@@ -38,7 +38,7 @@ export default function Hero() {
                     transition={{ duration: 0.5, delay: 0.2 }}
                     className="text-accent font-medium tracking-wide mb-4 text-lg"
                 >
-                    Hi, I&apos;m Ali Waris
+                    Hi, I&apos;m Shazim Haider
                 </motion.p>
 
                 <motion.h1
@@ -47,8 +47,8 @@ export default function Hero() {
                     transition={{ duration: 0.8, delay: 0.4 }}
                     className="text-5xl sm:text-7xl md:text-8xl font-bold mb-6 tracking-tight text-foreground"
                 >
-                    Web
-                    <span className="block text-foreground/50">Developer</span>
+                    Sales &
+                    <span className="block text-foreground/50">Business Executive</span>
                 </motion.h1>
 
                 <motion.p
@@ -57,7 +57,7 @@ export default function Hero() {
                     transition={{ duration: 0.5, delay: 0.6 }}
                     className="text-xl md:text-2xl text-foreground/60 max-w-2xl mx-auto mb-10"
                 >
-                    Building clean, scalable web apps &amp; solving real-world problems.
+                    A highly motivated BBA graduate with a solid foundation in business administration, sales strategy, and operations.
                 </motion.p>
 
                 <motion.div
@@ -66,7 +66,7 @@ export default function Hero() {
                     transition={{ duration: 0.5, delay: 0.8 }}
                 >
                     <a
-                        href="#projects"
+                        href="#activities"
                         className="inline-block border border-accent text-accent px-8 py-3 rounded-full hover:bg-accent hover:text-background transition-all duration-300 font-medium text-lg"
                     >
                         View My Work

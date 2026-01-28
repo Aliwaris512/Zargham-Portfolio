@@ -8,8 +8,8 @@ import SmoothScroll from "@/components/SmoothScroll";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-    title: "Ali Waris | Web Developer",
-    description: "Portfolio of Ali Waris, a Web Developer building clean, scalable web apps.",
+    title: "Shazim Haider | Sales & Business Executive",
+    description: "Portfolio of Shazim Haider, a Sales & Business Executive specializing in sales strategy, relationship management, and business development.",
 };
 
 import { Providers } from "./providers";

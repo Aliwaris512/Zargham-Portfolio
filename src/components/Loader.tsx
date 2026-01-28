@@ -18,7 +18,7 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
                     transition={{ duration: 0.5 }}
                     className="text-4xl md:text-6xl font-bold text-accent tracking-tighter"
                 >
-                    AW.
+                    SH.
                 </motion.div>
 
                 {/* Loading Bar */}

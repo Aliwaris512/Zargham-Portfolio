@@ -3,15 +3,15 @@
 import { motion } from "framer-motion";
 
 const skills = [
-    "JavaScript (ES6+)", "TypeScript", "React", "Next.js", "Vue.js",
-    "Node.js", "Python", "C++", "Tailwind CSS", "MySQL",
-    "React Native", "Git"
+    "Microsoft Tools", "Odoo Sales Management", "Team Management",
+    "Communication", "Analytical Skills", "Problem-solving",
+    "Leadership", "Project Management", "Negotiation",
+    "Customer Relationship", "Adaptability", "English", "Urdu"
 ];
 
 const education = [
-    { school: "Superior University", degree: "Bachelors in Robotics", year: "2023 - 2027" },
-    { school: "Ripha College", degree: "Intermediate in Computer Science", year: "2021 - 2023" },
-    { school: "Allied School", degree: "Matric in Computer", year: "2019 - 2021" },
+    { school: "University of Central Punjab", degree: "Bachelor's Degree in Management Sciences", year: "2021 - 2025" },
+    { school: "Lahore College of Commerce", degree: "Intermediate (I.Com)", year: "2019 - 2021" },
 ];
 
 export default function About() {
@@ -35,7 +35,7 @@ export default function About() {
                             <div className="absolute inset-0 bg-gradient-to-tr from-accent/10 to-transparent mix-blend-overlay z-20" />
                             <img
                                 src="/profile.jpg"
-                                alt="Ali Waris"
+                                alt="Shazim Haider"
                                 className="w-full h-full object-cover"
                             />
                         </div>
@@ -58,11 +58,11 @@ export default function About() {
                         </h2>
 
                         <p className="text-base sm:text-lg md:text-xl text-foreground/80 mb-5 leading-relaxed">
-                            I am a motivated and detail-oriented computer science student at Superior University with a strong passion for learning new technologies and solving real-world problems.
+                            Equipped with analytical and problem-solving skills honed through coursework in marketing, finance, operations, and human resources. Demonstrated ability to analyze market trends, develop effective strategies, and make data-driven decisions.
                         </p>
 
                         <p className="text-sm sm:text-base text-foreground/70 mb-8 leading-relaxed">
-                            I enjoy working on hands-on projects involving web development, robotics, and software engineering. My experience involves building frontend applications using modern frameworks like Vue.js and React.
+                            A proactive individual with excellent communication skills and a collaborative mindset, eager to contribute to the growth and success of a dynamic organization. Passionate about continuous learning and staying abreast of industry developments.
                         </p>
 
                         {/* Education */}
@@ -89,7 +89,7 @@ export default function About() {
                         {/* Skills Marquee */}
                         <div className="overflow-hidden">
                             <h3 className="text-lg font-semibold mb-4">
-                                Tech Stack & Tools
+                                Skills
                             </h3>
 
                             <motion.div

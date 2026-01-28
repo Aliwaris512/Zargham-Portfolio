@@ -10,8 +10,8 @@ import { cn } from "@/lib/utils";
 const navLinks = [
     { name: "Home", href: "#hero" },
     { name: "About", href: "#about" },
-    { name: "Work", href: "#projects" },
-    { name: "Services", href: "#services" },
+    { name: "Experience", href: "#experience" },
+    { name: "Activities", href: "#activities" },
     { name: "Contact", href: "#contact" },
 ];
 
@@ -39,7 +39,7 @@ export default function Navbar() {
         >
             <div className="container mx-auto px-6 h-20 flex items-center justify-between">
                 <Link href="#" className="text-2xl font-bold text-accent tracking-tighter">
-                    AW.
+                    SH.
                 </Link>
 
                 {/* Desktop Menu */}

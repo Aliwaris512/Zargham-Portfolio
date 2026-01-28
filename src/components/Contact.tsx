@@ -55,22 +55,24 @@ export default function Contact() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold mb-2 text-foreground">Email & Phone</h3>
-                                <a href="mailto:aliwariskhan512@gmail.com" className="block text-foreground/70 hover:text-accent transition-colors">aliwariskhan512@gmail.com</a>
-                                <a href="tel:03094501187" className="block text-foreground/70 hover:text-accent transition-colors mt-1">03094501187</a>
+                                <a href="mailto:shazimhaider512@gmail.com" className="block text-foreground/70 hover:text-accent transition-colors">shazimhaider512@gmail.com</a>
+                                <a href="tel:+923047750319" className="block text-foreground/70 hover:text-accent transition-colors mt-1">+92 304 775 0319</a>
                             </div>
                         </div>
 
                         <div className="flex items-start space-x-4">
                             <div className="p-3 bg-foreground/5 rounded-lg text-accent border border-foreground/10">
-                                <Github size={24} />
+                                <Linkedin size={24} />
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold mb-2 text-foreground">Socials</h3>
                                 <div className="flex space-x-4">
-                                    <a href="https://x.com/Aliwaris0505" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors"><Twitter size={20} /></a>
-                                    <a href="https://www.linkedin.com/in/ali-waris-b1a9ab318/" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors"><Linkedin size={20} /></a>
-                                    <a href="https://www.instagram.com/yeah._.itz_ali?igsh=dHY4eDB1eTRnZnQ1" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors"><Instagram size={20} /></a>
-                                    <a href="https://github.com/Aliwaris512" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors"><Github size={20} /></a>
+                                    <a href="https://www.instagram.com/shazim_hdr?igsh=MXFlbGVydzFoMDl0dA==" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors flex items-center gap-2">
+                                        <Instagram size={20} />
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/shazim-haider-a8546130a/" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors flex items-center gap-2">
+                                        <Linkedin size={20} />
+                                    </a>
                                 </div>
                             </div>
                         </div>
