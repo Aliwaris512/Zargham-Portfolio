@@ -8,8 +8,8 @@ import SmoothScroll from "@/components/SmoothScroll";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-    title: "Shazim Haider | Sales & Business Executive",
-    description: "Portfolio of Shazim Haider, a Sales & Business Executive specializing in sales strategy, relationship management, and business development.",
+    title: "Zargham Haider | Business Development Manager & Growth Strategist",
+    description: "Portfolio of Zargham Haider, a Business Development Manager with 6+ years of success in client acquisition, B2B sales, and revenue growth across global markets.",
 };
 
 import { Providers } from "./providers";

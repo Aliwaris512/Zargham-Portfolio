@@ -4,47 +4,91 @@ import { motion } from "framer-motion";
 
 const experiences = [
     {
-        role: "Relationship Executive",
-        company: "United Bank Limited",
-        location: "Lahore",
-        period: "Present",
+        role: "Business Development Manager",
+        company: "CodeSuite",
+        location: "Dubai, UAE (Hybrid)",
+        period: "Jun 2025 – Present",
         description: [
-            "Developed and maintained long-term relationships with key clients, enhancing customer loyalty and retention.",
-            "Identified and analyzed client financial profiles to recommend personalized banking solutions and services.",
-            "Facilitated cross-selling of bank products by understanding client portfolios and suggesting complementary services.",
-            "Coordinated with internal departments to ensure timely and accurate delivery of banking products to clients."
+            "Identifying new growth opportunities and building strong partnerships.",
+            "Driving client acquisition and negotiating contracts in competitive markets.",
+            "Leading market analysis, planning, and sales initiatives to exceed revenue targets."
         ]
     },
     {
-        role: "Sales Manager Executive",
-        company: "Xfinity Call Center",
-        location: "Lahore",
-        period: "2023 - 2024",
+        role: "Senior Business Developer",
+        company: "CodeSuite",
+        location: "Dubai, UAE (Hybrid)",
+        period: "Oct 2024 – Present",
         description: [
-            "Developed and implemented strategic sales plans to achieve company targets and increase revenue.",
-            "Built and maintained strong relationships with clients to ensure repeat business and customer satisfaction.",
-            "Coordinated with the marketing department to create promotional materials and campaigns to boost sales."
+            "Identifying new growth opportunities and building strong partnerships.",
+            "Driving client acquisition and negotiating contracts in competitive markets.",
+            "Leading market analysis, planning, and sales initiatives to exceed revenue targets."
         ]
     },
     {
-        role: "Amazon Account Handler",
-        company: "Amazon Wholesaler",
-        location: "Lahore",
-        period: "2022 - 2023",
+        role: "Business Development Manager",
+        company: "Byte Sailors",
+        location: "Lahore, Pakistan (Remote)",
+        period: "Mar 2024 – Apr 2025",
         description: [
-            "Managed and optimized multiple Amazon seller accounts to maximize sales and profitability.",
-            "Handled product listings by creating compelling descriptions, titles, and English keywords to improve search rankings.",
-            "Monitored account health metrics and implemented corrective actions to prevent policy violations and suspensions."
+            "Managed global clients and scaled business operations through digital platforms.",
+            "Executed strategic business development campaigns and client outreach."
         ]
     },
     {
-        role: "Business Developer",
-        company: "Byte Sailors Internship",
-        location: "Lahore",
-        period: "Nov 2022 - Jul 2023",
+        role: "Business Development Manager",
+        company: "IT Extension",
+        location: "Lahore, Pakistan (On-site)",
+        period: "Feb 2024 – Oct 2024",
         description: [
-            "Identified and pursued new business opportunities to expand the client base and drive revenue growth.",
-            "Built and maintained strong client relationships to ensure customer satisfaction and repeat business."
+            "Provided consultancy and led sales initiatives for IT services.",
+            "Successfully closed multiple B2B deals through tailored proposals."
+        ]
+    },
+    {
+        role: "Business Development Representative",
+        company: "PureLogics",
+        location: "Lahore, Pakistan (On-site)",
+        period: "Jan 2023 – Apr 2024",
+        description: [
+            "Focused on CRM management, bid preparation, and lead generation.",
+            "Developed customized solutions and maintained strong client accounts."
+        ]
+    },
+    {
+        role: "Business Development Executive",
+        company: "SpyreSync",
+        location: "Lahore, Pakistan (On-site)",
+        period: "Jun 2022 – Jan 2023",
+        description: [
+            "Handled freelancing platforms, client acquisition, and business growth strategies."
+        ]
+    },
+    {
+        role: "Business Development Executive",
+        company: "Value Business Solutions",
+        location: "Lahore, Pakistan",
+        period: "Jan 2021 – Jan 2022",
+        description: [
+            "Specialized in proposal writing, B2B sales, and bid management."
+        ]
+    },
+    {
+        role: "Representative",
+        company: "Call Center",
+        location: "Lahore, Pakistan",
+        period: "Mar 2019 – Jan 2020",
+        description: [
+            "Handled inbound and outbound client communications to support business operations."
+        ]
+    },
+    {
+        role: "Archive Engineer",
+        company: "Dunya News",
+        location: "Lahore, Pakistan",
+        period: "Feb 2018 – Feb 2019",
+        description: [
+            "Managed and maintained media archives ensuring accurate cataloguing and retrieval of content."
         ]
     }
 ];

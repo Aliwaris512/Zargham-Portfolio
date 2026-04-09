@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, Download } from "lucide-react";
 
 export default function Hero() {
     return (
@@ -38,7 +38,7 @@ export default function Hero() {
                     transition={{ duration: 0.5, delay: 0.2 }}
                     className="text-accent font-medium tracking-wide mb-4 text-lg"
                 >
-                    Hi, I&apos;m Shazim Haider
+                    Hi, I&apos;m Zargham Haider
                 </motion.p>
 
                 <motion.h1
@@ -47,8 +47,8 @@ export default function Hero() {
                     transition={{ duration: 0.8, delay: 0.4 }}
                     className="text-5xl sm:text-7xl md:text-8xl font-bold mb-6 tracking-tight text-foreground"
                 >
-                    Sales &
-                    <span className="block text-foreground/50">Business Executive</span>
+                    Business Development
+                    <span className="block text-foreground/50">Manager & Growth Strategist</span>
                 </motion.h1>
 
                 <motion.p
@@ -57,19 +57,28 @@ export default function Hero() {
                     transition={{ duration: 0.5, delay: 0.6 }}
                     className="text-xl md:text-2xl text-foreground/60 max-w-2xl mx-auto mb-10"
                 >
-                    A highly motivated BBA graduate with a solid foundation in business administration, sales strategy, and operations.
+                    6+ years of proven success in client acquisition, B2B sales, and revenue growth across global markets.
                 </motion.p>
 
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.5, delay: 0.8 }}
+                    className="flex flex-col sm:flex-row items-center justify-center gap-4"
                 >
                     <a
                         href="#activities"
                         className="inline-block border border-accent text-accent px-8 py-3 rounded-full hover:bg-accent hover:text-background transition-all duration-300 font-medium text-lg"
                     >
                         View My Work
+                    </a>
+                    <a
+                        href="/Zargham_BDM.pdf"
+                        download="Zargham_Haider_CV.pdf"
+                        className="inline-flex items-center gap-2 bg-accent text-background px-8 py-3 rounded-full hover:bg-accent/90 transition-all duration-300 font-medium text-lg"
+                    >
+                        <Download size={20} />
+                        Download CV
                     </a>
                 </motion.div>
             </div>

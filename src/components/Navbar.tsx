@@ -39,7 +39,7 @@ export default function Navbar() {
         >
             <div className="container mx-auto px-6 h-20 flex items-center justify-between">
                 <Link href="#" className="text-2xl font-bold text-accent tracking-tighter">
-                    SH.
+                    ZH.
                 </Link>
 
                 {/* Desktop Menu */}

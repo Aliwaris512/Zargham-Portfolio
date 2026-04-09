@@ -3,15 +3,14 @@
 import { motion } from "framer-motion";
 
 const skills = [
-    "Microsoft Tools", "Odoo Sales Management", "Team Management",
-    "Communication", "Analytical Skills", "Problem-solving",
-    "Leadership", "Project Management", "Negotiation",
-    "Customer Relationship", "Adaptability", "English", "Urdu"
+    "B2B Sales", "Client Acquisition", "Proposal Writing", "Account Management",
+    "Upwork", "Fiverr", "Freelancer.com", "HubSpot", "Zoho CRM", "Salesforce",
+    "Relationship Building", "Negotiation", "Workflow Optimization", "Strategic Planning",
+    "Lead Generation", "Bid Management", "CRM Management", "Market Analysis"
 ];
 
 const education = [
-    { school: "University of Central Punjab", degree: "Bachelor's Degree in Management Sciences", year: "2021 - 2025" },
-    { school: "Lahore College of Commerce", degree: "Intermediate (I.Com)", year: "2019 - 2021" },
+    { school: "Bahauddin Zakariya University", degree: "Bachelor of Science in Information Technology (BSIT)", year: "Sep 2015 – Jun 2019" },
 ];
 
 export default function About() {
@@ -35,7 +34,7 @@ export default function About() {
                             <div className="absolute inset-0 bg-gradient-to-tr from-accent/10 to-transparent mix-blend-overlay z-20" />
                             <img
                                 src="/profile.jpg"
-                                alt="Shazim Haider"
+                                alt="Zargham Haider"
                                 className="w-full h-full object-cover"
                             />
                         </div>
@@ -58,11 +57,11 @@ export default function About() {
                         </h2>
 
                         <p className="text-base sm:text-lg md:text-xl text-foreground/80 mb-5 leading-relaxed">
-                            Equipped with analytical and problem-solving skills honed through coursework in marketing, finance, operations, and human resources. Demonstrated ability to analyze market trends, develop effective strategies, and make data-driven decisions.
+                            Business Development Manager and Growth Strategist with 6+ years of proven success in client acquisition, B2B sales, and revenue growth across global markets. Specialized in platforms like Upwork, Fiverr, and Freelancer.com with expertise in building strong client relationships and executing sales strategies.
                         </p>
 
                         <p className="text-sm sm:text-base text-foreground/70 mb-8 leading-relaxed">
-                            A proactive individual with excellent communication skills and a collaborative mindset, eager to contribute to the growth and success of a dynamic organization. Passionate about continuous learning and staying abreast of industry developments.
+                            Experienced in negotiating high-value contracts and passionate about helping brands scale sustainably through tailored business development strategies and process optimization. Proven track record of reducing lead response times and expanding pipelines in UAE and Pakistan markets.
                         </p>
 
                         {/* Education */}

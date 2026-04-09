@@ -1,28 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code2, Globe, Layout, Bot } from "lucide-react";
+import { Handshake, TrendingUp, Users, ClipboardList } from "lucide-react";
 
 const services = [
     {
-        icon: <Globe size={40} />,
-        title: "Web Development",
-        description: "Building responsive, fast, and SEO-friendly websites that look great on all devices."
+        icon: <TrendingUp size={40} />,
+        title: "B2B Sales Strategy",
+        description: "Designing and executing tailored sales strategies to acquire high-value clients and drive consistent revenue growth for businesses."
     },
     {
-        icon: <Code2 size={40} />,
-        title: "Full-Stack Apps",
-        description: "End-to-end application development using modern frameworks like Next.js and Node.js."
+        icon: <Handshake size={40} />,
+        title: "Client Acquisition",
+        description: "Leveraging platforms like Upwork, Fiverr, and Freelancer.com to identify, engage, and close deals with global clients."
     },
     {
-        icon: <Layout size={40} />,
-        title: "UI/UX Design",
-        description: "Creating intuitive and aesthetically pleasing user interfaces with a focus on user experience."
+        icon: <Users size={40} />,
+        title: "Business Development",
+        description: "Building strong partnerships, expanding into new markets, and managing relationships to scale business operations sustainably."
     },
     {
-        icon: <Bot size={40} />,
-        title: "AI Integration",
-        description: "Enhancing applications with intelligent features using the latest AI models and APIs."
+        icon: <ClipboardList size={40} />,
+        title: "Proposal & Bid Management",
+        description: "Crafting compelling proposals and managing the full bid lifecycle to maximize win rates and secure high-value contracts."
     }
 ];
 

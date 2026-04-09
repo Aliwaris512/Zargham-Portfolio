@@ -55,8 +55,8 @@ export default function Contact() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold mb-2 text-foreground">Email & Phone</h3>
-                                <a href="mailto:shazimhaider512@gmail.com" className="block text-foreground/70 hover:text-accent transition-colors">shazimhaider512@gmail.com</a>
-                                <a href="tel:+923047750319" className="block text-foreground/70 hover:text-accent transition-colors mt-1">+92 304 775 0319</a>
+                                <a href="mailto:zarghamh96@gmail.com" className="block text-foreground/70 hover:text-accent transition-colors">zarghamh96@gmail.com</a>
+                                <a href="tel:+923204501039" className="block text-foreground/70 hover:text-accent transition-colors mt-1">+92 320 4501039</a>
                             </div>
                         </div>
 
@@ -67,10 +67,7 @@ export default function Contact() {
                             <div>
                                 <h3 className="text-xl font-bold mb-2 text-foreground">Socials</h3>
                                 <div className="flex space-x-4">
-                                    <a href="https://www.instagram.com/shazim_hdr?igsh=MXFlbGVydzFoMDl0dA==" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors flex items-center gap-2">
-                                        <Instagram size={20} />
-                                    </a>
-                                    <a href="https://www.linkedin.com/in/shazim-haider-a8546130a/" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors flex items-center gap-2">
+                                    <a href="https://www.linkedin.com/in/zargham-haider-189492161/" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-accent transition-colors flex items-center gap-2">
                                         <Linkedin size={20} />
                                     </a>
                                 </div>

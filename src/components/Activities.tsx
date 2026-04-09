@@ -5,24 +5,31 @@ import { Award, BookOpen } from "lucide-react";
 
 const activities = [
     {
-        title: "Vice-President of University's Club",
-        role: "Leadership",
-        period: "2022 - 2024",
-        description: "Led the university club operations, organized events, and managed a team of students to foster a vibrant campus community.",
+        title: "Client Acquisition & Upwork Growth",
+        role: "Key Achievement",
+        period: "Ongoing",
+        description: "Closed multiple high-value projects helping agencies and SMEs scale revenue through strategic bidding and platform optimization on Upwork and other freelancing platforms.",
         icon: <Award className="w-8 h-8 text-accent" />
     },
     {
-        title: "Marketing & Fundraising",
-        role: "Shaukat Khanum Cancer Memorial Hospital",
-        period: "2024",
-        description: "Participated in fundraising campaigns for the trust hospital, engaging with donors and organizing awareness drives.",
+        title: "B2B Sales Strategy",
+        role: "Key Achievement",
+        period: "Ongoing",
+        description: "Designed and implemented sales workflows that improved client retention and strengthened partnerships, driving consistent revenue growth across global markets.",
         icon: <Award className="w-8 h-8 text-accent" />
     },
     {
-        title: "Search Engine Optimization (SEO)",
-        role: "Course",
-        period: "Completed",
-        description: "Understanding and implementing on-page SEO techniques including keyword research, meta tags, and content optimization.",
+        title: "Global Market Expansion",
+        role: "Key Achievement",
+        period: "UAE & Pakistan",
+        description: "Built business pipelines in UAE and Pakistan, managing hybrid and remote teams to penetrate new markets and establish a strong international client base.",
+        icon: <Award className="w-8 h-8 text-accent" />
+    },
+    {
+        title: "Workflow Optimization",
+        role: "Key Achievement",
+        period: "Ongoing",
+        description: "Enhanced CRM systems and proposal processes, reducing lead response time by 30% and significantly improving conversion rates across all managed accounts.",
         icon: <BookOpen className="w-8 h-8 text-accent" />
     }
 ];
